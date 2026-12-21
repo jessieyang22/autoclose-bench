@@ -1,0 +1,346 @@
+{
+  "stage1": {
+    "day1_tx": 144786,
+    "day2_tx": 140021,
+    "day1_fraud": 281,
+    "day2_fraud": 211,
+    "day1_alerts": 5264,
+    "day2_alerts": 7027,
+    "day1_alert_rate": 0.03635710635006147,
+    "day2_alert_rate": 0.050185329343455626,
+    "day1_fraud_caught": 0.900355871886121,
+    "day2_fraud_caught": 0.8909952606635071,
+    "day1_alert_precision": 0.048062310030395135,
+    "day2_alert_precision": 0.026753949053650205
+  },
+  "budgets": [
+    {
+      "budget": 0.01,
+      "threshold": 0.00014219083070322864,
+      "day1_oof": {
+        "alerts": 5264,
+        "alert_fraud": 253,
+        "auto_close_rate_count": 0.5,
+        "auto_close_rate_dollars": 0.23745728440918182,
+        "missed_fraud": 2,
+        "missed_fraud_rate_count": 0.007905138339920948,
+        "missed_fraud_rate_dollars": 0.010926231161255101,
+        "escalated": 2632,
+        "escalated_precision": 0.09536474164133739
+      },
+      "day2": {
+        "alerts": 7027,
+        "alert_fraud": 188,
+        "auto_close_rate_count": 0.25772022200085387,
+        "auto_close_rate_dollars": 0.17711109280541507,
+        "missed_fraud": 0,
+        "missed_fraud_rate_count": 0.0,
+        "missed_fraud_rate_dollars": 0.0,
+        "escalated": 5216,
+        "escalated_precision": 0.036042944785276074
+      },
+      "day2_ci95": {
+        "auto_close_rate_count": [
+          0.24804326170485272,
+          0.26867795645367865
+        ],
+        "auto_close_rate_dollars": [
+          0.1526376294557464,
+          0.20394200694659603
+        ],
+        "missed_fraud_rate_count": [
+          0.0,
+          0.0
+        ],
+        "missed_fraud_rate_dollars": [
+          0.0,
+          0.0
+        ]
+      },
+      "day2_oracle": {
+        "alerts": 7027,
+        "alert_fraud": 188,
+        "auto_close_rate_count": 0.4431478582609933,
+        "auto_close_rate_dollars": 0.3536419665737725,
+        "missed_fraud": 1,
+        "missed_fraud_rate_count": 0.005319148936170213,
+        "missed_fraud_rate_dollars": 0.00039454478161244575,
+        "escalated": 3913,
+        "escalated_precision": 0.04778941988244314
+      },
+      "day2_full_label_model": {
+        "alerts": 7027,
+        "alert_fraud": 188,
+        "auto_close_rate_count": 0.5437597836914757,
+        "auto_close_rate_dollars": 0.5226257939416808,
+        "missed_fraud": 4,
+        "missed_fraud_rate_count": 0.02127659574468085,
+        "missed_fraud_rate_dollars": 0.025129747532925514,
+        "escalated": 3206,
+        "escalated_precision": 0.05739238927011853
+      }
+    },
+    {
+      "budget": 0.05,
+      "threshold": 0.04237954973887477,
+      "day1_oof": {
+        "alerts": 5264,
+        "alert_fraud": 253,
+        "auto_close_rate_count": 0.9477583586626139,
+        "auto_close_rate_dollars": 0.9619590944665698,
+        "missed_fraud": 12,
+        "missed_fraud_rate_count": 0.04743083003952569,
+        "missed_fraud_rate_dollars": 0.06440947817162547,
+        "escalated": 275,
+        "escalated_precision": 0.8763636363636363
+      },
+      "day2": {
+        "alerts": 7027,
+        "alert_fraud": 188,
+        "auto_close_rate_count": 0.9573075281058774,
+        "auto_close_rate_dollars": 0.9315031849460631,
+        "missed_fraud": 14,
+        "missed_fraud_rate_count": 0.07446808510638298,
+        "missed_fraud_rate_dollars": 0.09147616928726186,
+        "escalated": 300,
+        "escalated_precision": 0.58
+      },
+      "day2_ci95": {
+        "auto_close_rate_count": [
+          0.9523267397182297,
+          0.9622918741995161
+        ],
+        "auto_close_rate_dollars": [
+          0.8634799313164305,
+          0.9713942273350246
+        ],
+        "missed_fraud_rate_count": [
+          0.03773331304524244,
+          0.11351998705292118
+        ],
+        "missed_fraud_rate_dollars": [
+          0.0067712501312811955,
+          0.1984239121848253
+        ]
+      },
+      "day2_oracle": {
+        "alerts": 7027,
+        "alert_fraud": 188,
+        "auto_close_rate_count": 0.8858687918030453,
+        "auto_close_rate_dollars": 0.83144401198231,
+        "missed_fraud": 9,
+        "missed_fraud_rate_count": 0.047872340425531915,
+        "missed_fraud_rate_dollars": 0.08951124270689949,
+        "escalated": 802,
+        "escalated_precision": 0.2231920199501247
+      },
+      "day2_full_label_model": {
+        "alerts": 7027,
+        "alert_fraud": 188,
+        "auto_close_rate_count": 0.9375266827949338,
+        "auto_close_rate_dollars": 0.911836085552346,
+        "missed_fraud": 15,
+        "missed_fraud_rate_count": 0.0797872340425532,
+        "missed_fraud_rate_dollars": 0.09120066370853382,
+        "escalated": 439,
+        "escalated_precision": 0.3940774487471526
+      }
+    },
+    {
+      "budget": 0.1,
+      "threshold": 0.6329599055669983,
+      "day1_oof": {
+        "alerts": 5264,
+        "alert_fraud": 253,
+        "auto_close_rate_count": 0.9547872340425532,
+        "auto_close_rate_dollars": 0.9692572409896967,
+        "missed_fraud": 25,
+        "missed_fraud_rate_count": 0.09881422924901186,
+        "missed_fraud_rate_dollars": 0.1731601314496775,
+        "escalated": 238,
+        "escalated_precision": 0.957983193277311
+      },
+      "day2": {
+        "alerts": 7027,
+        "alert_fraud": 188,
+        "auto_close_rate_count": 0.9712537355912907,
+        "auto_close_rate_dollars": 0.9435886796463058,
+        "missed_fraud": 29,
+        "missed_fraud_rate_count": 0.15425531914893617,
+        "missed_fraud_rate_dollars": 0.1390242736009515,
+        "escalated": 202,
+        "escalated_precision": 0.7871287128712872
+      },
+      "day2_ci95": {
+        "auto_close_rate_count": [
+          0.9669844884018785,
+          0.975099615767753
+        ],
+        "auto_close_rate_dollars": [
+          0.8747224987966683,
+          0.9831435311011364
+        ],
+        "missed_fraud_rate_count": [
+          0.10475913621262459,
+          0.2078824430691582
+        ],
+        "missed_fraud_rate_dollars": [
+          0.046726900419588435,
+          0.2593513804776132
+        ]
+      },
+      "day2_oracle": {
+        "alerts": 7027,
+        "alert_fraud": 188,
+        "auto_close_rate_count": 0.9666998719225843,
+        "auto_close_rate_dollars": 0.9407450844801911,
+        "missed_fraud": 18,
+        "missed_fraud_rate_count": 0.09574468085106383,
+        "missed_fraud_rate_dollars": 0.1039134267903704,
+        "escalated": 234,
+        "escalated_precision": 0.7264957264957265
+      },
+      "day2_full_label_model": {
+        "alerts": 7027,
+        "alert_fraud": 188,
+        "auto_close_rate_count": 0.9666998719225843,
+        "auto_close_rate_dollars": 0.9398703980563006,
+        "missed_fraud": 30,
+        "missed_fraud_rate_count": 0.1595744680851064,
+        "missed_fraud_rate_dollars": 0.1341738159497977,
+        "escalated": 234,
+        "escalated_precision": 0.6752136752136753
+      }
+    }
+  ],
+  "budget_grid": [
+    {
+      "budget": 0.0,
+      "day1_oof_auto_close": 0.1848404255319149,
+      "day2_auto_close": 0.09691191119965846,
+      "day2_auto_close_dollars": 0.056872737807714346,
+      "day2_missed": 0,
+      "day2_missed_rate": 0.0
+    },
+    {
+      "budget": 0.01,
+      "day1_oof_auto_close": 0.5,
+      "day2_auto_close": 0.25772022200085387,
+      "day2_auto_close_dollars": 0.17711109280541507,
+      "day2_missed": 0,
+      "day2_missed_rate": 0.0
+    },
+    {
+      "budget": 0.02,
+      "day1_oof_auto_close": 0.8848784194528876,
+      "day2_auto_close": 0.7281912622740857,
+      "day2_auto_close_dollars": 0.6478331519784583,
+      "day2_missed": 6,
+      "day2_missed_rate": 0.031914893617021274
+    },
+    {
+      "budget": 0.03,
+      "day1_oof_auto_close": 0.9243920972644377,
+      "day2_auto_close": 0.853137896684218,
+      "day2_auto_close_dollars": 0.7869760721372643,
+      "day2_missed": 9,
+      "day2_missed_rate": 0.047872340425531915
+    },
+    {
+      "budget": 0.04,
+      "day1_oof_auto_close": 0.9399696048632219,
+      "day2_auto_close": 0.9261420236231678,
+      "day2_auto_close_dollars": 0.9038447352718854,
+      "day2_missed": 14,
+      "day2_missed_rate": 0.07446808510638298
+    },
+    {
+      "budget": 0.05,
+      "day1_oof_auto_close": 0.9477583586626139,
+      "day2_auto_close": 0.9573075281058774,
+      "day2_auto_close_dollars": 0.9315031849460631,
+      "day2_missed": 14,
+      "day2_missed_rate": 0.07446808510638298
+    },
+    {
+      "budget": 0.06,
+      "day1_oof_auto_close": 0.9488981762917933,
+      "day2_auto_close": 0.9594421517005834,
+      "day2_auto_close_dollars": 0.9334737229217264,
+      "day2_missed": 14,
+      "day2_missed_rate": 0.07446808510638298
+    },
+    {
+      "budget": 0.08,
+      "day1_oof_auto_close": 0.9536474164133738,
+      "day2_auto_close": 0.9705421943930553,
+      "day2_auto_close_dollars": 0.9431831197322197,
+      "day2_missed": 26,
+      "day2_missed_rate": 0.13829787234042554
+    },
+    {
+      "budget": 0.1,
+      "day1_oof_auto_close": 0.9547872340425532,
+      "day2_auto_close": 0.9712537355912907,
+      "day2_auto_close_dollars": 0.9435886796463058,
+      "day2_missed": 29,
+      "day2_missed_rate": 0.15425531914893617
+    }
+  ],
+  "learning_curve_budget_5pct": [
+    {
+      "labeled_alerts": 250,
+      "runs": 16,
+      "median_auto_close": 0.9127650490963426,
+      "median_missed_fraud": 0.09574468085106383,
+      "worst_missed_fraud": 0.22872340425531915
+    },
+    {
+      "labeled_alerts": 500,
+      "runs": 20,
+      "median_auto_close": 0.9439305535790523,
+      "median_missed_fraud": 0.09574468085106383,
+      "worst_missed_fraud": 0.25
+    },
+    {
+      "labeled_alerts": 1000,
+      "runs": 20,
+      "median_auto_close": 0.9051515582752241,
+      "median_missed_fraud": 0.06648936170212766,
+      "worst_missed_fraud": 0.14893617021276595
+    },
+    {
+      "labeled_alerts": 2000,
+      "runs": 20,
+      "median_auto_close": 0.9353920592002277,
+      "median_missed_fraud": 0.07712765957446809,
+      "worst_missed_fraud": 0.18617021276595744
+    },
+    {
+      "labeled_alerts": 5264,
+      "runs": 1,
+      "median_auto_close": 0.9573075281058774,
+      "median_missed_fraud": 0.07446808510638298,
+      "worst_missed_fraud": 0.07446808510638298
+    }
+  ],
+  "headline": {
+    "Day-1 transactions": "144,786",
+    "Day-2 transactions": "140,021",
+    "Day-2 alerts raised by stage 1": "7,027",
+    "Day-2 fraud caught by stage 1": "89.1%",
+    "Day-2 alert precision (share of alerts that are fraud)": "2.7%",
+    "Budget 1%, day-2 auto-closed by count": "25.8%",
+    "Budget 1%, day-2 auto-closed by dollars": "17.7%",
+    "Budget 1%, day-2 alerted fraud missed (count)": "0 of 188 (0.0%)",
+    "Budget 1%, day-2 alerted fraud dollars missed": "0.0%",
+    "Budget 5%, day-2 auto-closed by count": "95.7%",
+    "Budget 5%, day-2 auto-closed by dollars": "93.2%",
+    "Budget 5%, day-2 alerted fraud missed (count)": "14 of 188 (7.4%)",
+    "Budget 5%, day-2 alerted fraud dollars missed": "9.1%",
+    "Budget 10%, day-2 auto-closed by count": "97.1%",
+    "Budget 10%, day-2 auto-closed by dollars": "94.4%",
+    "Budget 10%, day-2 alerted fraud missed (count)": "29 of 188 (15.4%)",
+    "Budget 10%, day-2 alerted fraud dollars missed": "13.9%"
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "Day-1 transactions": "144,786",
+  "Day-2 transactions": "140,021",
+  "Day-2 alerts raised by stage 1": "7,027",
+  "Day-2 fraud caught by stage 1": "89.1%",
+  "Day-2 alert precision (share of alerts that are fraud)": "2.7%",
+  "Budget 1%, day-2 auto-closed by count": "25.8%",
+  "Budget 1%, day-2 auto-closed by dollars": "17.7%",
+  "Budget 1%, day-2 alerted fraud missed (count)": "0 of 188 (0.0%)",
+  "Budget 1%, day-2 alerted fraud dollars missed": "0.0%",
+  "Budget 5%, day-2 auto-closed by count": "95.7%",
+  "Budget 5%, day-2 auto-closed by dollars": "93.2%",
+  "Budget 5%, day-2 alerted fraud missed (count)": "14 of 188 (7.4%)",
+  "Budget 5%, day-2 alerted fraud dollars missed": "9.1%",
+  "Budget 10%, day-2 auto-closed by count": "97.1%",
+  "Budget 10%, day-2 auto-closed by dollars": "94.4%",
+  "Budget 10%, day-2 alerted fraud missed (count)": "29 of 188 (15.4%)",
+  "Budget 10%, day-2 alerted fraud dollars missed": "13.9%"
+}
